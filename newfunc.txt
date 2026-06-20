@@ -1,1 +1,1 @@
-newfunc
+newfunc-debug
